@@ -21,9 +21,9 @@ def init():
 
 def main():
     while True:
-        var.clock.tick(var.FPS)
         manage()
         input_handle()
+        var.clock.tick(var.FPS)
 
 def manage():
     if var.scene == 'title':
