@@ -1,8 +1,7 @@
 import pygame
 
-pygame.font.init()
-
 class Font():
+    pygame.font.init()
     title = pygame.font.Font('Font/neodgm.ttf', 60)
     place = pygame.font.Font('Font/neodgm.ttf', 32)
     normal_text_large = pygame.font.Font('Font/neodgm.ttf', 32)

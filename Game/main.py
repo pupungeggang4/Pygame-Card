@@ -11,10 +11,10 @@ import title
 import field
 import battle
 
-var.clock = pygame.time.Clock()
-
 def init():
-    var.screen = pygame.display.set_mode((1280, 800))
+    pygame.init()
+    var.screen = pygame.display.set_mode((1280, 720), vsync=1)
+
     pygame.display.set_caption('Dessert Card RPG')
     img.image_load()
     start.start_title()
@@ -23,7 +23,7 @@ def main():
     while True:
         manage()
         input_handle()
-        var.clock.tick(var.FPS)
+
 
 def manage():
     if var.scene == 'title':

@@ -96,19 +96,19 @@ def camera_adjust_x():
     return None
 
 def camera_adjust_y():
-    if var.Field.size[1] < 800:
+    if var.Field.size[1] < 720:
         var.Camera.x = -1 * (400 - var.Field.size[0] // 2)
         return None
 
     visual_y = var.Player_Field.position[1] - var.Camera.y
-    visual_y_diff = 320 - visual_y
+    visual_y_diff = 280 - visual_y
     var.Camera.y -= visual_y_diff
 
     if var.Camera.y <= 0:
         var.Camera.y = 0
 
-    if 800 + var.Camera.y >= var.Field.size[1]:
-        var.Camera.y = var.Field.size[1] - 800
+    if 720 + var.Camera.y >= var.Field.size[1]:
+        var.Camera.y = var.Field.size[1] - 720
         return None
 
     return None

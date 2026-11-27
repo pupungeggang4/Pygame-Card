@@ -16,10 +16,10 @@ class Animation():
     place_box_rect = [40, -120, 240, 80]
     scene_transition = False
     scene_transition_tick = 0
-    scene_transition_rect = [0, -800, 1280, 800]
+    scene_transition_rect = [0, -800, 1280, 720]
     scene_transition_field = False
     scene_transition_field_tick = 0
-    scene_transition_field_rect = [0, -800, 1280, 800]
+    scene_transition_field_rect = [0, -800, 1280, 720]
     attack = False
     attack_tick = 0
     attack_frame = 0
